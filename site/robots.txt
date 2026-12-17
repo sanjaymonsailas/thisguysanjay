@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://thisguysanjay.is-a.dev/sitemap.xml

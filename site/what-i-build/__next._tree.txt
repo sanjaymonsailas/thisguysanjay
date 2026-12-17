@@ -1,0 +1,7 @@
+:HL["/_next/static/chunks/199e4apnk9uxb.css","style"]
+:HL["/_next/static/media/44e6502b066b6e43-s.p.3mm4bn5tfabgi.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/6e7755c9813efd51-s.p.0pan85mumqyf3.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/b8dfa3d21eb22018-s.p.3lxpqujs87tck.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"what-i-build","h":96,"c":"$Q2"}]]
+0:{"b":"ErvJRzbGoFBN4tJ1_NW9n","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
