@@ -1,4 +1,6 @@
 User-Agent: *
 Allow: /
+Disallow: /*index.txt
+Disallow: /*__next.
 
 Sitemap: https://thisguysanjay.is-a.dev/sitemap.xml

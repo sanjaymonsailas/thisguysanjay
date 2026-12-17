@@ -1,0 +1,47 @@
+# Sanjaymon Sailas (thisguysanjay)
+
+> Sanjaymon Sailas is a software architect and product builder in Kerala, India, and the founder of Aura Triangle. Web applications, AI integrations, ERP, CRM and automation.
+
+- Name: Sanjaymon Sailas. Online he goes by thisguysanjay.
+- Work: software architect and product builder, founder of Aura Triangle (https://auratriangle.com/).
+- Based in: Ernakulam, Kerala, India.
+- Contact: sanjaymonsailas@gmail.com, +91 63797 37092
+- Away from work: singing and stage performance, exploring Kerala, chess, badminton and cricket.
+
+### What he builds
+
+- Web applications: Booking, ordering, dashboards, portals. Pages that load fast, work on a phone and can be changed without a developer. Made with: Vue, React, Next.js, Node.js, Express, PHP.
+- AI chatbots and integrations: Assistants that answer from your own data, and models that pull out what matters, wired into the systems you already run. Made with: AI integrations, Model Context Protocol.
+- ERP platforms: Stock, orders, purchasing and billing working from the same numbers, one module at a time. Made with: Vue, Node.js, Express, MySQL.
+- CRM and lead management: Every enquiry in one queue, every customer in one place, and a reminder before anyone is forgotten. Made with: Vue, Node.js, Express, MySQL.
+- Workflow and email automation: Notifications, follow-ups, routing and approvals. The steps people repeat every day, done without being asked. Made with: Node.js, workflows, email.
+- SEO automation: Research, audits and content work that a script can do every week, so a person can spend the time on writing. Made with: Workflows, AI integrations.
+
+## Work
+
+Six projects, all from Aura Triangle.
+
+- [Aura Triangle](https://thisguysanjay.is-a.dev/work/aura-triangle/): The company I founded, and the site that runs its front door. Made with PHP, MySQL, JavaScript, Sass, GSAP, Lenis.
+- [A site AI can ask](https://thisguysanjay.is-a.dev/work/agent-access/): AI assistants can query Aura Triangle directly and get real answers. Made with Model Context Protocol, PHP, JavaScript.
+- [Pricing calculator](https://thisguysanjay.is-a.dev/work/pricing-calculator/): The price, before the phone call. Made with JavaScript, PHP, MySQL.
+- [Lead Management](https://thisguysanjay.is-a.dev/work/lead-management/): Every enquiry lands in one queue and gets followed up. Made with Vue, Node.js, Express, MySQL.
+- [CRM](https://thisguysanjay.is-a.dev/work/crm/): Contacts, deals and conversations in one place. Made with Vue, Node.js, Express, MySQL.
+- [ERP](https://thisguysanjay.is-a.dev/work/erp/): Stock, orders and billing working from the same numbers. Made with Vue, Node.js, Express, MySQL.
+
+## Pages
+
+- [Home](https://thisguysanjay.is-a.dev/): an overview of everything below
+- [All work](https://thisguysanjay.is-a.dev/work/): the six projects in one place
+- [What I build](https://thisguysanjay.is-a.dev/what-i-build/): the six kinds of software, with the technology used for each
+- [About](https://thisguysanjay.is-a.dev/about/): who he is and how he works
+- [Explore](https://thisguysanjay.is-a.dev/explore/): his photographs and short films. Mountains: Peermadu, Vagamon, Elappara and the hills between them. Sea: Kovalam to Kanyakumari, where the land runs out. Forest: Kanchiyar, Vattavada and the pines of Vagamon. Roads: The part most people call getting there.
+- [Stage](https://thisguysanjay.is-a.dev/stage/): songs he has covered, with clips
+- [Contact](https://thisguysanjay.is-a.dev/contact/): email, phone and profiles
+
+## Elsewhere
+
+- [GitHub](https://github.com/sanjaymonsailas)
+- [LinkedIn](https://www.linkedin.com/in/sanjaymon-sailas/)
+- [Instagram](https://www.instagram.com/sanjaymon_sailas)
+- [Aura Triangle](https://auratriangle.com/)
+- [Founder profile on Aura Triangle](https://auratriangle.com/about/sanjaymon-sailas)
